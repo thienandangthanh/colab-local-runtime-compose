@@ -3,7 +3,8 @@ services:
     image: asia-docker.pkg.dev/colab-images/public/runtime
     restart: unless-stopped
     ports:
-      - "0.0.0.0:9000:8080"
+      - "0.0.0.0:9000:8080" # Colab runtime
+      - "0.0.0.0:9001:9001" # OAuth callback port
     deploy:
       resources:
         reservations:
